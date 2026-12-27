@@ -1,0 +1,2 @@
+slug: u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63
+brief: Satu baris 1-200 char: judul lagu on-repeat terlama + line/momen yang bikin replay, detail personal/spesifik. Jangan lirik panjang. Entry ke-2 dari 3, sudut lagu/era/genre/momen berbeda total dari entry pertama.
